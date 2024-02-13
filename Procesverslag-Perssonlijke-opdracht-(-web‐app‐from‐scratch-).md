@@ -4,19 +4,30 @@
 ### Procesverslag Persoonlijke opdracht: (Wiki)
 
 Ik begon de persoonlijke opdracht met het bedenken van een thema voor de teamwebsite. Dit thema werd eenden en dat thema heb ik ook toegepast in mijn persoonlijke web app. Na het bedenken van mijn thema maakte ik vlug een html breakdown schets waarna ik vervolgens aan de gang kon gaan met het coderen. Als eerst structureerde ik mijn html waarna ik vervolgens begon aan een beetje stijlen in CSS.
-![WhatsApp Image 2024-02-13 at 13 00 33](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/6326656f-5f9d-4b5a-ad77-41ed931c9073)
+
+<img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ae405145-b628-49fe-abb6-c3c59b5e76e1" "width="300" height="200"/>
 
 
 Al snel kwam ik erachter dat veel klasgenoten wat vaardiger waren in het coderen dan ik wat best demotiverend werkte maar tegelijk kon ik ze ook om hulp vragen wanneer ik ergens niet uitkwam. Het eerst waar ik tegenaan liep was dat sommige selectors in CSS elkaar overlapte. Ik heb mijn teamgenoten om hulp gevraagd en die zeiden dat ik dit met classes op kon lossen. Dit heb ik ook gedaan ook al is dit waarschijnlijk niet de meest overzichtelijke manier. Waarschijnlijk ook omdat ik de classes namen gaf zoals Section1, Section2 en Section3 maar omdat mijn code niet al te lang was, bleef mijn CSS code nog redelijk overzichtelijk.
-(afbeelding .section 1)
+
+![Classnames screenshot](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/42860207-7fab-4032-9d48-cd9286e3be9e)
 
 Al snel liep ik een beetje te knoeien met het plaatsen van elementen, maar na hulp vragen aan teamgenoten en het uitproberen en leren van mijn fouten is het uiteindelijk gelukt met de plaatsing van elementen. Vooral Flexbox heeft mij hiermee verder geholpen en daardoor ben ik er ook wat vaardiger mee geworden. Het eerstvolgende wat hierna heb gedaan is het linken van mijn JSON.file dit heb ik geleerd bij een klassikale uitleg over JSON.files.
 Hierna heb ik de site responsive gemaakt. Dit koste nog best wat werk want ook hiermee zat ik weer te knoeien bij bepaalde secties van mijn website. Wat mij hierbij heeft geholpen is weer het gebruiken van flexboxes en dit keer ook flex-wrap. Dit was alleen niet genoeg daarnaast heb ik bij Kevin uitleg gevraagd over CSS Media Queries. Dit heeft mij enorm geholpen om mijn site voldoende responsive te maken.
+
+![flex1](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/cf097854-acbb-4b78-bcd9-16fe513e44fa)
+![flex2](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/0febdfbf-ddd1-469d-b830-e6eda303ca81)
+![json-file-linked](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/b3e8b1f7-e954-416d-a670-1932f8575475)
+![Media-queries](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/4651fa93-a639-4d6a-bac5-3dba99563692)
+
 (afbeelding flexboxes, json.file linken, media queries )
 
 Na dit werd het eens tijd om mijn code in de HTML validator en CSS validator te halen. Dit resulteerde in een boel errors binnen de html validator. Om dit op te lossen moest ik elke section een heading geven en mijn script binnen de body zetten. Dit waren kleine errors maar door de validator zal ik ze nu geen tweede keer maken.
+
+![Validators](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ea04af15-1420-48e8-8289-66ce8e156098)
 ( html validator )
 
 Tegen het einde van de website besloot ik nog een functie toe te voegen aan de img in de nav. Ik zorgde ervoor dat wanneer je de img aanklikte de website automatisch naar de random eend button scrolde. Dit heb ik op het einde nog snel even gecodeerd om te experimenteren. Na dit was ik klaar met mijn persoonlijke website nu werd het tijd om op de documentatie en het teamproject te focussen.
 (functiee scroll )
+![clickableduck](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/d532afc3-f57f-4a16-b960-ce90b47ce99e)
 
