@@ -5,7 +5,14 @@
 
 Ik begon de persoonlijke opdracht met het bedenken van een thema voor de teamwebsite. Dit thema werd eenden en dat thema heb ik ook toegepast in mijn persoonlijke web app. Na het bedenken van mijn thema maakte ik vlug een html breakdown schets waarna ik vervolgens aan de gang kon gaan met het coderen. Als eerst structureerde ik mijn html waarna ik vervolgens begon aan een beetje stijlen in CSS.
 
+
+
 <img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ae405145-b628-49fe-abb6-c3c59b5e76e1" alt="test" width="300">
+<img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/e69bde1e-e969-4ca7-90a2-ba9304f88327" alt="test" width="500">
+
+Wij begonnen als groepje met het maken van een JSON.file die dezelfde inhoud had. Ik begreep eerst niet wat een JSON.file precies was maar gelukkig legde Quinten dit aan mij uit. Het is namelijk een gestructureerd tekst bestandje dat gegevens opslaat in een eenvoudige leesbare indeling genaamd Javascript Object Notation oftewel JSON.  
+
+<img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/95e60f3d-fe03-4b5a-88ab-c3c31b620d29" alt="test" width="500">
 
 Al snel kwam ik erachter dat veel klasgenoten wat vaardiger waren in het coderen dan ik wat best demotiverend werkte maar tegelijk kon ik ze ook om hulp vragen wanneer ik ergens niet uitkwam. Het eerst waar ik tegenaan liep was dat sommige selectors in CSS elkaar overlapte. Ik heb mijn teamgenoten om hulp gevraagd en die zeiden dat ik dit met classes op kon lossen. Dit heb ik ook gedaan ook al is dit waarschijnlijk niet de meest overzichtelijke manier. Waarschijnlijk ook omdat ik de classes namen gaf zoals Section1, Section2 en Section3 maar omdat mijn code niet al te lang was, bleef mijn CSS code nog redelijk overzichtelijk.
 
