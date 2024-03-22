@@ -3,10 +3,18 @@
 
 Ik begon met het maken van mijn HTML bestandje waarin ik een basis maakte voor mijn website. Ook linkte ik mijn CSS en Javascript bestandje aan deze HTML. Ik keek of alles wel goed was gelinkt doormiddel van een console.log en door mijn body achtergrond paars te maken.
 
-
-
 ## CSS
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/0a1a6be3-5b55-42f1-bc3a-249b218b9566)
+
+
 
 ## Javascript
 
-Wij begonnen als groepje met het maken van een JSON.file die dezelfde inhoud had. Ik begreep eerst niet wat een JSON.file precies was maar gelukkig legde Quinten dit aan mij uit. Het is namelijk een gestructureerd tekst bestandje dat gegevens opslaat in een eenvoudige leesbare indeling genaamd Javascript Object Notation oftewel JSON.  
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/0ee91382-4c70-4045-8d18-30329cec25be)
+
+Wij begonnen als groepje met het maken van een JSON.file die dezelfde inhoud had. Ik begreep eerst niet wat een JSON.file precies was maar gelukkig legde Quinten dit aan mij uit. Het is namelijk een gestructureerd tekst bestandje dat gegevens opslaat in een eenvoudige leesbare indeling genaamd Javascript Object Notation oftewel JSON. Ik heb vervolgens mijn data.
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/93336772-7b11-466d-8f39-4830b0f6d418)
+
+Naast dit heb ik ook een Randomduck API toegevoegd aan mijn pagina.
