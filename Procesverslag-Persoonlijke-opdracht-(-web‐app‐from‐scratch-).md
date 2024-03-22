@@ -1,13 +1,9 @@
 # Welcome to the web-app-from-scratch-2324 wiki!
 
-## # Webappfromsratch
-### Procesverslag Persoonlijke opdracht: (Wiki)
-
-Ik begon de persoonlijke opdracht met het bedenken van een thema voor de teamwebsite. Dit thema werd eenden en dat thema heb ik ook toegepast in mijn persoonlijke web app. Na het bedenken van mijn thema maakte ik vlug een html breakdown schets waarna ik vervolgens aan de gang kon gaan met het coderen. Als eerst structureerde ik mijn html waarna ik vervolgens begon aan een beetje stijlen in CSS.
 
 
 
-<img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ae405145-b628-49fe-abb6-c3c59b5e76e1" alt="test" width="300">
+
 <img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/e69bde1e-e969-4ca7-90a2-ba9304f88327" alt="test" width="500">
 
 Wij begonnen als groepje met het maken van een JSON.file die dezelfde inhoud had. Ik begreep eerst niet wat een JSON.file precies was maar gelukkig legde Quinten dit aan mij uit. Het is namelijk een gestructureerd tekst bestandje dat gegevens opslaat in een eenvoudige leesbare indeling genaamd Javascript Object Notation oftewel JSON.  
