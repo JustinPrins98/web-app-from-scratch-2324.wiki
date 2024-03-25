@@ -7,6 +7,8 @@ Ik begon met het maken van mijn HTML bestandje waarin ik een basis maakte voor m
 
 ![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/d6294180-b45e-4234-9859-b925c1273da0)
 
+![Classnames screenshot](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/42860207-7fab-4032-9d48-cd9286e3be9e)
+
 
 Al snel kwam ik erachter dat veel klasgenoten wat vaardiger waren in het coderen dan ik wat best demotiverend werkte maar tegelijk kon ik ze ook om hulp vragen wanneer ik ergens niet uitkwam. Het eerst waar ik tegenaan liep was dat sommige selectors in CSS elkaar overlapte. Ik heb mijn teamgenoten om hulp gevraagd en die zeiden dat ik dit met classes op kon lossen. Dit heb ik ook gedaan ook al is dit waarschijnlijk niet de meest overzichtelijke manier. Waarschijnlijk ook omdat ik de classes namen gaf zoals Section1, Section2 en Section3 maar omdat mijn code niet al te lang was, bleef mijn CSS code nog redelijk overzichtelijk.
 
