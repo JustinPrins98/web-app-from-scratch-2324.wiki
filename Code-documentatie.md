@@ -37,20 +37,35 @@ Deze sectie bevat wat aanvullende tekt over het eendje. De tekt is gegenereerd d
 
 Deze sectie bevat 3 karakter waarop de eend op zou willen poepen. Wanneer je op een bepaalde VH komt binnen de webpagina zullen de karatkers een klein beetje bewegen.
 
-2.4 Footer De footer bevat contact informatie ook deze tekst is gegenereerd door chatgpt.
+### Footer 
 
-3. CSS Styling
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/7963c315-d29c-465a-92da-3772c3111984)
+
+De footer bevat contact informatie ook deze tekst is gegenereerd door chatgpt.
+
+## CSS Styling
+
 Dingen waar ik vooral mee gewerkt heb binnen CSS tijdens deze opdracht zijn.
 
-Flexboxes: Voorheen gebruikte ik niet zo vaak flexboxen en was ik slecht in het plaatsen van elementen. Ik heb bij het maken van deze CSS veel gewerkt met flexboxes om elementen te plaatsen en flex-wrap om elementen responsive te maken.
+### Flexboxes 
 
-flex1
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/17aa7675-dec8-40ee-85f1-2758ea769ef1)
 
-Media Queries: Media Queries heb ik nooit eerder toegepast in CSS. Dit keer moest ik het wel gebruiken omdat ik op een bepaald breakpoint de tekst onder elkaar moest krijgen. Dit heeft geholpen om de pagina responsive te krijgen en heeft mij de basis van media queries geleerd.
+Voorheen gebruikte ik niet zo vaak flexboxes en was ik slecht in het plaatsen van elementen. Ik heb bij het maken van deze CSS veel gewerkt met flexboxes om elementen te plaatsen en flex-wrap om elementen responsive te maken.
 
-Media-queries
+### Media Queries
 
-Hover states: Om buttons te stylen wanneer je erover heen hoverd.
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/fc6cb2e7-160c-4d98-8b90-d479f5c68e1f)
+
+Media Queries heb ik nooit eerder toegepast in CSS. Dit keer moest ik het wel gebruiken omdat ik op een bepaald breakpoint de tekst onder elkaar moest krijgen. Dit heeft geholpen om de pagina responsive te krijgen en heeft mij de basis van media queries geleerd.
+
+### Hover states 
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/5ce17e7a-6c20-45f9-914e-6e1a0b2d52b0)
+
+Om buttons te stijlen wanneer je erover heen hovert.
+
+### Wat kan ik anders doen
 
 Wat ik de volgende keer anders kan doen. Costum properties en benamingen: De volgende keer wil ik costum properties toevoegen om makkelijker de styling aan te passen eventueel een darkmode toe te voegen. Ook wil ik mijn classnames verbeteren om mijn CSS meer structuur te geven waardoor het voor mij en voor anderen overzichtelijker wordt.
 
