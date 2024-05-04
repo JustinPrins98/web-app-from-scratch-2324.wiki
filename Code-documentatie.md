@@ -96,11 +96,12 @@ Hier worden een paar consts aan html elementen(id) gekoppeld. Er zitten nu event
 
 Ook bevat het een functie die ervoor zorgt dat er willekeurige eenden foto's verschijnen wanneer je op een specefieke button klikt. Deze foto's komen vanuit een Unsplash API.
 
-image
+### Scroll
 
 De javascript bevat ook een scroll event listener om de 3e sectie te animeren wanneer het in beeld komt.
 
-image
+### NAV image
 
-5. Aanvullingen
+### Aanvullingen
+
 De code bevat comments om de overzichtelijkheid te bevorderen. De Web app is gebouwd met HTML, CSS en vanilla JavaScript. De Web app maakt gebruik van externa data zoals JSON files en een Unsplash API.
