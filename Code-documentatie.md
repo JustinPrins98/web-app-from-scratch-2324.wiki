@@ -1,8 +1,8 @@
-#Code documentatie
+# Code documentatie
 
 Deze pagina bevat de documentatie voor mijn code die ik heb gemaakt tijdens het vak Web App From Scratch. De webpagina is een persoonlijke pagina van het eendje. De webpagina is gemaakt om te oefenen met API's, JSON.files en mijn vaardigheden in CSS, HTML en Javascript te verbeteren.
 
-##HTML Structuur
+## HTML Structuur
 
 ### Document structuur 
 Het HTML document bevat een header,main en een footer
@@ -69,10 +69,17 @@ Om buttons te stijlen wanneer je erover heen hovert.
 
 Wat ik de volgende keer anders kan doen. Costum properties en benamingen: De volgende keer wil ik costum properties toevoegen om makkelijker de styling aan te passen eventueel een darkmode toe te voegen. Ook wil ik mijn classnames verbeteren om mijn CSS meer structuur te geven waardoor het voor mij en voor anderen overzichtelijker wordt.
 
-4. JavaScript
-De jS bevat een functie die data van een externe JSON file ophaalt. De data wordt weeregeven door op buttons te klikken.
+## JavaScript
 
-json-file-linked
+### fetchData
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/b6f13e2b-52d2-4eee-b4c8-a60d411e010b)
+
+Hier maak ik de functie aan die data haalt uit mijn json file, die op github staat. 'return' statement zorgt ervoor dat het resultaat van de
+fetch functie wordt doorgegeven aan de rest van het programma. .then staat toe dat de code wordt uitgevoerd als !response.ok is wordt er
+de json file gereturned. Gaat dit fout dan wordt throw getriggerd en om te voorkomen dat er vanaf het begin een error op de site wordt getoond
+wanneer er iets fout gaat, gebruikt ik .catch.
+
 
 Ook bevat het een functie die ervoor zorgt dat er willekeurige eenden foto's verschijnen wanneer je op een specefieke button klikt. Deze foto's komen vanuit een Unsplash API.
 
