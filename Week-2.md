@@ -8,6 +8,8 @@ Het plan was om in week 1 de gehele individuele opdracht te maken en in week 2 d
 
 De displayData functie heb ik veranderd naar toggleDisplayData als je nu weer op een knop klikt verdwijnt de data van de eerder geklikte knop. In de oude functie werkte dit niet en bleef alle data telkens op beeld staan. De data wordt getoond in het vierkante vlak.
 
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/deaa7880-e762-47ad-b24e-43547d5e2d76)
+
 ![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/2b6b357d-1095-4c6d-a329-422175f3db3d)
 
 Ook heb ik nog een extra functie aangemaakt die data van Unsplash afhaalt. Hiervoor heb ik de Unsplash API gebruikt. Kevin heeft mij uitgelegd hoe ik dit moest doen. Ik zie helaas wel dat mijn key op dit moment voor iedereen zichtbaar is, die moet ik voortaan in een .env file zetten. De functie haalt random duck images vanuit de Unsplash database.
@@ -22,8 +24,7 @@ Na dit werd het eens tijd om mijn code in de HTML validator en CSS validator te 
 
 ![clickableduck](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/d532afc3-f57f-4a16-b960-ce90b47ce99e)
 
-Tegen het einde van de website besloot ik nog een functie toe te voegen aan de img in de nav. Ik zorgde ervoor dat wanneer je de img aanklikte de website automatisch naar de random eend button scrolde. Dit heb ik op het einde nog snel even gecodeerd om te experimenteren. Na dit was ik klaar met mijn persoonlijke website nu werd het tijd om op de documentatie en het teamproject te focussen.
-
+Tegen het einde van de website besloot ik nog een functie toe te voegen aan de img in de nav. Ik zorgde ervoor dat wanneer je de img aanklikte de website automatisch naar de random eend button scrolde. Dit heb ik op het einde nog snel even gecodeerd met behulp van chatgpt. Na dit was ik klaar met mijn persoonlijke website nu werd het tijd om op de documentatie en het teamproject te focussen.
 
 ## Conclusie 
 
