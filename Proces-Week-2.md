@@ -26,6 +26,13 @@ Na dit werd het eens tijd om mijn code in de HTML validator en CSS validator te 
 
 Tegen het einde van de website besloot ik nog een functie toe te voegen aan de img in de nav. Ik zorgde ervoor dat wanneer je de img aanklikte de website automatisch naar de random eend button scrolde. Dit heb ik op het einde nog snel even gecodeerd met behulp van chatgpt. Na dit was ik klaar met mijn persoonlijke website nu werd het tijd om op de documentatie en het teamproject te focussen.
 
+## Wat heb ik deze week geleerd
+- Nieuwe html elementen.
+- HTML semantiek (HTML validator)
+- Externe API/API(keys)
+- Github push, pull & commit
+- Media queries
+
 ## Conclusie 
 
 Om dit alles te concluderen vond ik dit een vrij uitdagende opdracht vanwege mijn gebrek aan kennis. Ik begreep niet veel van Github en van javascript. Wel heb ik mijzelf verbeterd in HTML en CSS zo heb ik nieuwe html tags geleerd zoals figures en figcaption dankzij mijn teamgenoten. 
