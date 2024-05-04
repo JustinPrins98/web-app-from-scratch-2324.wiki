@@ -80,6 +80,19 @@ fetch functie wordt doorgegeven aan de rest van het programma. .then staat toe d
 de json file gereturned. Gaat dit fout dan wordt throw getriggerd en om te voorkomen dat er vanaf het begin een error op de site wordt getoond
 wanneer er iets fout gaat, gebruikt ik .catch.
 
+### toggleDisplayData
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/f3dc45a0-2993-461d-8d81-351a2a37a51c)
+
+De functie toggleDisplayData(key) regelt de weergave van gegevens op basis van een specifieke key. Wanneer de huidige key gelijk is aan de opgegeven key, wordt de weergave van gegevens gewist. Als de keys niet overeenkomen, wordt via een asynchrone fetchData-functie gegevens opgehaald en getoond in het outputDiv-element, specifiek gerelateerd aan de opgegeven key.
+
+### De knoppen
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/fd740638-3dfa-40ac-9da0-7444842c586c)
+
+Hier worden een paar consts aan html elementen(id) gekoppeld. Er zitten nu event listeners aan de knoppen. ToggleDisplayData(key)-functie wordt aangeroepen wanneer er op een knop wordt geklikt.
+
+### Unsplash API
 
 Ook bevat het een functie die ervoor zorgt dat er willekeurige eenden foto's verschijnen wanneer je op een specefieke button klikt. Deze foto's komen vanuit een Unsplash API.
 
