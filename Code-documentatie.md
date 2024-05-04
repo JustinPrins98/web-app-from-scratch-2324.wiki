@@ -1,24 +1,41 @@
-Documentatie persoonlijke eenden website Justin Prins
-1. Introductie
-2. HTML Structuur
-3. CSS Styling
-4. JavaScript
-5. Aanvullingen
-1. Introductie
-Dit document bevat documentatie voor mijn code die ik heb gemaakt tijdens het vak Web App From Scratch. De webpagina is een persoonlijke pagina van het eendje. De webpagina is gemaakt om te oefenene met API's, JSON.files en mijn vaardigheden in CSS, HTML en Javascript te verbeteren.
+#Code documentatie
 
-2. HTML Structuur
-2.1 Document structuur Het HTML document bevat een header,main en een footer
+Deze pagina bevat de documentatie voor mijn code die ik heb gemaakt tijdens het vak Web App From Scratch. De webpagina is een persoonlijke pagina van het eendje. De webpagina is gemaakt om te oefenen met API's, JSON.files en mijn vaardigheden in CSS, HTML en Javascript te verbeteren.
 
-2.2 Header De header bevat een fixed nav met een mijn naam "Justin Prins" en een eenden icoon. Het icoontje is klikbaar en scrollt je naar de button die ervoor zorgt dat je een random eenden foto te zien krijgt.
+##HTML Structuur
 
-2.3 Main De main is onderverdeel in 3 verschillende secties.
+### Document structuur 
+Het HTML document bevat een header,main en een footer
 
-Sectie 1 Deze sectie laat een png afbeelding zien van het eendje wat ik bij de introductie van de minor heb ontvangen. Onder het eendje staan buttons, wanneer je op de buttons klikt verschijnt er informatie over het eendje in het vakje naast het eendje. De informatie komt vanuit een JSON.file.
+### Header 
 
-Sectie 2 Deze sectie bevat wat aanvullende tekt over het eendje. De tekt is gegenereerd door chatgpt. Naast de text staat een button en een afbeelding. De button is gelinkt met een Unsplash API wanneer je op de button klikt zal er een willekeurig afbeelding van een een in de figure verschijnen.
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ca119297-21cb-4835-aaee-b38ed0c63975)
 
-Sectie 3 Deze sectie bevat 3 karakter waarop de eend op zou willen poepen. Wanneer je op een bepaalde VH komt binnen de webpagina zullen de karatkers een klein beetje bewegen.
+De header bevat een fixed nav met een mijn naam "Justin Prins" en een eenden icoon. Het icoontje is klikbaar en scrollt je naar de button die ervoor zorgt dat je een random eenden foto te zien krijgt.
+
+### Main 
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/9351ea38-debc-46bc-8755-a250fb9b8e0b)
+
+De main is onderverdeel in 3 verschillende secties.
+
+### Sectie 1 
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/1f74e9d2-cc9e-4772-bda6-06272b7b87dc)
+
+Deze sectie laat een png afbeelding zien van het eendje wat ik bij de introductie van de minor heb ontvangen. Onder het eendje staan buttons, wanneer je op de buttons klikt verschijnt er informatie over het eendje in het vakje naast het eendje. De informatie komt vanuit een JSON.file.
+
+### Sectie 2
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/c59c74d9-3234-4926-bc21-6f2dce69d2b5)
+
+Deze sectie bevat wat aanvullende tekt over het eendje. De tekt is gegenereerd door chatgpt. Naast de text staat een button en een afbeelding. De button is gelinkt met een Unsplash API wanneer je op de button klikt zal er een willekeurig afbeelding van een een in de figure verschijnen.
+
+### Sectie 3 
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/c5314724-9a1c-433c-bd17-80fd51387dd1)
+
+Deze sectie bevat 3 karakter waarop de eend op zou willen poepen. Wanneer je op een bepaalde VH komt binnen de webpagina zullen de karatkers een klein beetje bewegen.
 
 2.4 Footer De footer bevat contact informatie ook deze tekst is gegenereerd door chatgpt.
 
