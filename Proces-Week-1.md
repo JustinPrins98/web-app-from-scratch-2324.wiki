@@ -43,6 +43,8 @@ Hierna heb ik wat eventlisteners op mijn knoppen gezet, wanneer ik nu op een van
 
 De functie toggledisplaydata was in die fase nog gewoon displaydata en werkte nog niet naar behoren. Dit heb ik uiteindelijk in week 2 opgelost met een beetje hulp van chatgpt. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki. 
 
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/325b6de3-6896-4e6f-aced-53ed42cfbfbe)
+
 ![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/fad9b449-e98a-4f25-b635-b54f1dba7537)
 
 Onderaan mijn pagina had ik een paar bewegende elementen geplaatst die moesten gaan bewegen wanneer je scrolt bij een bepaald punt op de web page. Ik had zelf geen idee hoe ik dit voor elkaar moest krijgen, daarom heb ik bij deze functie ook chatgpt om hulp gevraagd. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki.
