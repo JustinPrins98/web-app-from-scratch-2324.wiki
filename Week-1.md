@@ -26,6 +26,7 @@ Al snel kwam ik erachter dat veel klasgenoten wat vaardiger waren in het coderen
 Ook heb ik een costum property aangemaakt om gewoon eens even te bekijken hoe costum properties ook alweer werkte. Ik had de costum property nergens toegepast. Maar om het ergens toe te passen had ik bijvoorbeeld P { color: var(--naam-van-costum-property) } kunnen gebruiken.
 
 <img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/056f5020-b0b4-46e8-8538-c588077c9ec7" alt="test" width="500">
+
 ![Classnames screenshot](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/42860207-7fab-4032-9d48-cd9286e3be9e)
 
 Al snel liep ik een beetje te knoeien met het plaatsen van elementen, maar na hulp vragen aan teamgenoten en het uitproberen en leren van mijn fouten is het uiteindelijk gelukt met de plaatsing van elementen. Vooral Flexbox heeft mij hiermee verder geholpen en daardoor ben ik er ook wat vaardiger mee geworden. Het probleem wat ik vooral had was flexbox toepassen op het verkeerde element, ik had flexbox bijvoorbeeld niet in de parent toegepast.
@@ -33,3 +34,7 @@ Al snel liep ik een beetje te knoeien met het plaatsen van elementen, maar na hu
 ![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/95404c42-bf12-4123-ae6f-24bef0b849c2)
 
 Op begeven moment werd het tijd om in javascript een functie aan te maken waarmee ik data uit mijn JSON file op kon halen. We kregen klassikaal uitgelegd hoe we dit moesten coderen, ik begreep er alleen niet veel van. Na de uitleg vroeg ik mijn klasgenoten om extra informatie en ging ik op zoek naar extra uitleg op het internet, want ik wilde begrijpen wat fetch() .then() en catch() precies doen. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki.
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/f45b4efc-8c7a-4791-bae5-2334ca743e82)
+
+Hierna heb ik wat eventlisteners op mijn knoppen gezet, wanneer ik nu op een van de knoppen bovenaan de pagina klik wordt de functie toggleDisplayData aangeroepen. Hiermee kan ik bepaalde data in mijn Json file tonen wanneer er op een knop wordt geklikt. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki. Deze functie heb ik met behulp van mijn klasgenoten gebouwd. Ik wist gelukkig bij het maken van deze functie wel al hoe eventlisteners werken.
