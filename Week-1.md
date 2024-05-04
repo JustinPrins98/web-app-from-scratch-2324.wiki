@@ -1,7 +1,14 @@
 ## Wat heb ik gedaan
+
+Ik begon de persoonlijke opdracht met het bedenken van een thema. Gelukkig hadden wij al een thema voor ons teamproject wat over eendjes ging. Daarom heb ik voor mijn persoonlijke site ook het thema eendjes gebruikt.
+
+<img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ae405145-b628-49fe-abb6-c3c59b5e76e1" alt="test" width="300">
+
+Na het bedenken van mijn thema begon ik met schetsen op A4 papier. Toen mijn schets klaar was besloot ik notificaties van HTML elementen neer te zetten in mijn schets. Het werd dus een beetje een HTML breakdown schets. Een puntje waar ik alleen niet op heb gelet was het ontwerpen voor mobile first. De volgende keer zou ik waarschijnlijk ook een mobil schets maken en waarschijnlijk zou ik deze schets ook als eerst maken. Dit is iets wat ik in mijn komende projecten/opdrachten kan verbeteren.
+
 <img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/e69bde1e-e969-4ca7-90a2-ba9304f88327" alt="test" width="500">
 
-Ik begon met het maken van mijn HTML bestandje waarin ik een basis maakte voor mijn website. Ook linkte ik mijn CSS en Javascript bestandje aan deze HTML. Ik keek of alles wel goed was gelinkt doormiddel van een console.log en door mijn body achtergrond paars te maken.
+Toen ik de code in dook begon ik met het maken van mijn HTML bestandje waarin ik een basis maakte voor mijn website. Ook linkte ik mijn CSS en Javascript bestandje aan deze HTML. Ik keek of alles wel goed was gelinkt doormiddel van een console.log en door mijn body achtergrond paars te maken.
 
 ![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/0ee91382-4c70-4045-8d18-30329cec25be)
 
