@@ -1,19 +1,19 @@
 ## Wat heb ik gedaan
-Hierna heb ik de site responsive gemaakt. Dit koste nog best wat werk want ook hiermee zat ik weer te knoeien bij bepaalde secties van mijn website. Wat mij hierbij heeft geholpen is weer het gebruiken van flexboxes en dit keer ook flex-wrap. Dit was alleen niet genoeg daarnaast heb ik bij Kevin uitleg gevraagd over CSS Media Queries. Dit heeft mij enorm geholpen om mijn site voldoende responsive te maken.
+
+Het plan was om in week 1 de gehele individuele opdracht te maken en in week 2 de teamopdracht te maken. Helaas lukte het mij niet om de individuele opdracht binnen een week af te krijgen. Hierdoor moest ik uiteindelijk ook in week 2 aan de slag aan mijn individuele opdracht.
 
 <img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/4651fa93-a639-4d6a-bac5-3dba99563692" alt="test" width="300">
 
-
-
-
-Na dit werd het eens tijd om mijn code in de HTML validator en CSS validator te halen. Dit resulteerde in een boel errors binnen de html validator. Om dit op te lossen moest ik elke section een heading geven en mijn script binnen de body zetten. Dit waren kleine errors maar door de validator zal ik ze nu geen tweede keer maken.
+Ik heb deze week de site responsive gemaakt. Dit koste nog best wat werk want ook hiermee zat ik weer te knoeien bij bepaalde secties van mijn website. Wat mij hierbij heeft geholpen is gebruik maken van flexboxes en dit keer ook flex-wrap. Daarnaast heb ik bij Kevin uitleg gevraagd over CSS Media Queries. Dit heeft mij enorm geholpen om mijn site voldoende responsive te maken.
 
 ![Validators](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ea04af15-1420-48e8-8289-66ce8e156098)
 
+Na dit werd het eens tijd om mijn code in de HTML validator en CSS validator te halen. Dit resulteerde in een boel errors binnen de html validator. Om dit op te lossen moest ik elke section een heading geven en mijn script binnen de body zetten. Dit waren kleine errors maar door de validator zal ik ze nu geen tweede keer maken.
+
+![clickableduck](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/d532afc3-f57f-4a16-b960-ce90b47ce99e)
 
 Tegen het einde van de website besloot ik nog een functie toe te voegen aan de img in de nav. Ik zorgde ervoor dat wanneer je de img aanklikte de website automatisch naar de random eend button scrolde. Dit heb ik op het einde nog snel even gecodeerd om te experimenteren. Na dit was ik klaar met mijn persoonlijke website nu werd het tijd om op de documentatie en het teamproject te focussen.
 
-![clickableduck](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/d532afc3-f57f-4a16-b960-ce90b47ce99e)
 
 ## Conclusie 
 
