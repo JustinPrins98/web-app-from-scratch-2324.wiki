@@ -2,6 +2,12 @@
 
 Het plan was om in week 1 de gehele individuele opdracht te maken en in week 2 de teamopdracht te maken. Helaas lukte het mij niet om de individuele opdracht binnen een week af te krijgen. Hierdoor moest ik uiteindelijk ook in week 2 aan de slag aan mijn individuele opdracht.
 
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/58a9d25b-eb13-451c-a7ee-67cf312c4b3c)
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/23d53369-47ac-410b-8f24-83ecc4a7f2d4)
+
+De displayData functie heb ik veranderd naar toggleDisplayData als je nu weer op een knop klikt verdwijnt de data van de eerder geklikte knop. In de oude functie werkte dit niet en bleef alle data telkens op beeld staan. De data wordt getoond in het vierkante vlak.
+
 <img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/4651fa93-a639-4d6a-bac5-3dba99563692" alt="test" width="300">
 
 Ik heb deze week de site responsive gemaakt. Dit koste nog best wat werk want ook hiermee zat ik weer te knoeien bij bepaalde secties van mijn website. Wat mij hierbij heeft geholpen is gebruik maken van flexboxes en dit keer ook flex-wrap. Daarnaast heb ik bij Kevin uitleg gevraagd over CSS Media Queries. Dit heeft mij enorm geholpen om mijn site voldoende responsive te maken.
