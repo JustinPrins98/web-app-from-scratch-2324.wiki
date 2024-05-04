@@ -8,9 +8,13 @@ Het plan was om in week 1 de gehele individuele opdracht te maken en in week 2 d
 
 De displayData functie heb ik veranderd naar toggleDisplayData als je nu weer op een knop klikt verdwijnt de data van de eerder geklikte knop. In de oude functie werkte dit niet en bleef alle data telkens op beeld staan. De data wordt getoond in het vierkante vlak.
 
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/2b6b357d-1095-4c6d-a329-422175f3db3d)
+
+Ook heb ik nog een extra functie aangemaakt die data van Unsplash afhaalt. Hiervoor heb ik de Unsplash API gebruikt. Kevin heeft mij uitgelegd hoe ik dit moest doen. Ik zie helaas wel dat mijn key op dit moment voor iedereen zichtbaar is, die moet ik voortaan in een .env file zetten. De functie haalt random duck images vanuit de Unsplash database.
+
 <img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/4651fa93-a639-4d6a-bac5-3dba99563692" alt="test" width="300">
 
-Ik heb deze week de site responsive gemaakt. Dit koste nog best wat werk want ook hiermee zat ik weer te knoeien bij bepaalde secties van mijn website. Wat mij hierbij heeft geholpen is gebruik maken van flexboxes en dit keer ook flex-wrap. Daarnaast heb ik bij Kevin uitleg gevraagd over CSS Media Queries. Dit heeft mij enorm geholpen om mijn site voldoende responsive te maken.
+Ik heb deze week ook de site responsive gemaakt. Dit koste nog best wat werk want ook hiermee zat ik weer te knoeien bij bepaalde secties van mijn website. Wat mij hierbij heeft geholpen is gebruik maken van flexboxes en dit keer ook flex-wrap. Daarnaast heb ik bij Kevin uitleg gevraagd over CSS Media Queries. Dit heeft mij enorm geholpen om mijn site voldoende responsive te maken.
 
 ![Validators](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ea04af15-1420-48e8-8289-66ce8e156098)
 
