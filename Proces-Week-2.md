@@ -28,7 +28,9 @@ Tegen het einde van de website besloot ik nog een functie toe te voegen aan de i
 
 ## Conclusie 
 
-Om dit alles te concluderen vond ik dit een vrij uitdagende opdracht vanwege mijn gebrek aan kennis. Ik begreep niet veel van Github en van javascript. Wel heb ik mijzelf verbeterd in HTML en CSS zo heb ik nieuwe html tags geleerd zoals <figures> en <figcaption> dankzij mijn teamgenoten. Ook heb ik beter leren positioneren met flexbox bijvoorbeeld door flex toe te passen op meerde elementen zowel de parent en het child elementen. Ik heb zelfs heel even grid gebruikt om dingen te positioneren maar hierbij liep ik vast. 
+Om dit alles te concluderen vond ik dit een vrij uitdagende opdracht vanwege mijn gebrek aan kennis. Ik begreep niet veel van Github en van javascript. Wel heb ik mijzelf verbeterd in HTML en CSS zo heb ik nieuwe html tags geleerd zoals <figures> en <figcaption> dankzij mijn teamgenoten. 
+
+Ook heb ik beter leren positioneren met flexbox bijvoorbeeld door flex toe te passen op meerde elementen zowel de parent en het child elementen. Ik heb zelfs heel even grid gebruikt om dingen te positioneren maar hierbij liep ik vast.
 
 Ook met de CSS selectors liep ik vast waardoor ik classes ging gebruiken, uiteindelijk waren de benamingen van de classes ook niet handig maar dit viel nog te overzien omdat dit een klein CSS bestandje was. Javascript bleef ik moeilijk vinden vanaf het begin tot het einde. Ik begin het nu een klein beetje te begrijpen omdat ik een Javascript begrippen bestandje voor mijzelf aan het maken ben. Al met al heb ik voldoende geleerd tijdens dit vak en heb ik ook dingen bedacht die ik in de toekomst wil toepassen zoals costum properties, aria-labels. Ook zou ik mijzelf meer willen verdiepen in Javascript en CSS.
 
