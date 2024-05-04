@@ -18,8 +18,11 @@ Al snel kwam ik erachter dat veel klasgenoten wat vaardiger waren in het coderen
 
 Ook heb ik een costum property aangemaakt om gewoon eens even te bekijken hoe costum properties ook alweer werkte. Ik had de costum property nergens toegepast. Maar om het ergens toe te passen had ik bijvoorbeeld P { color: var(--naam-van-costum-property) } kunnen gebruiken.
 
+<img src="https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/056f5020-b0b4-46e8-8538-c588077c9ec7" alt="test" width="500">
+![Classnames screenshot](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/42860207-7fab-4032-9d48-cd9286e3be9e)
 
+Al snel liep ik een beetje te knoeien met het plaatsen van elementen, maar na hulp vragen aan teamgenoten en het uitproberen en leren van mijn fouten is het uiteindelijk gelukt met de plaatsing van elementen. Vooral Flexbox heeft mij hiermee verder geholpen en daardoor ben ik er ook wat vaardiger mee geworden. Het probleem wat ik vooral had was flexbox toepassen op het verkeerde element, ik had flexbox bijvoorbeeld niet in de parent toegepast.
 
-![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/93336772-7b11-466d-8f39-4830b0f6d418)
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/95404c42-bf12-4123-ae6f-24bef0b849c2)
 
-Naast dit heb ik ook een Randomduck API toegevoegd aan mijn pagina.
+Op begeven moment werd het tijd om in javascript een functie aan te maken waarmee ik data uit mijn JSON file op kon halen. We kregen klassikaal uitgelegd hoe we dit moesten coderen, ik begreep er alleen niet veel van. Na de uitleg vroeg ik mijn klasgenoten om extra informatie en ging ik op zoek naar extra uitleg op het internet, want ik wilde begrijpen wat fetch() .then() en catch() precies doen. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki.
