@@ -94,13 +94,21 @@ Hier worden een paar consts aan html elementen(id) gekoppeld. Er zitten nu event
 
 ### Unsplash API
 
-Ook bevat het een functie die ervoor zorgt dat er willekeurige eenden foto's verschijnen wanneer je op een specefieke button klikt. Deze foto's komen vanuit een Unsplash API.
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/ae8377d5-5f53-4866-9ea7-65671388de2c)
+
+Deze code haalt willekeurige eendafbeeldingen op van de Unsplash API wanneer er op een knop met ID "getRandomDuck" wordt geklikt. Het gebruikt een acceskey om toegang te krijgen tot de API. Nadat de afbeeldings-URL is ontvangen, wordt deze toegewezen aan het src-attribuut van een afbeeldingselement met ID "duckImage" op de webpagina. Eventuele fouten tijdens het fetchen van de afbeelding worden afgehandeld en gelogd naar de console.
 
 ### Scroll
 
-De javascript bevat ook een scroll event listener om de 3e sectie te animeren wanneer het in beeld komt.
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/fa5d1ed7-9b7b-4a40-ae19-13098e57e8b3)
+
+Er wordt een scroll event listener toegevoegd aan de pagina, die controleert of de gebruiker naar de sectie is gescrolld door de positie van de pagina te vergelijken met de berekende offset. Als de gebruiker naar de sectie heeft gescrolld, past de code transformaties toe op de podiumitems om ze omhoog te bewegen.
 
 ### NAV image
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/133417c3-9a67-4a18-8d26-e3ea1a422a65)
+
+Deze code voegt een event listener toe aan een klikbaar element met de ID 'clickableNavImage'. Wanneer dit element wordt geklikt, wordt de functie uitgevoerd. Deze functie zoekt het element met de ID 'duckImage' en schuift de viewport van de pagina naar dit element met een vloeiende animatie, dankzij de optie 'smooth' in de methode 'scrollIntoView'.
 
 ### Aanvullingen
 
