@@ -37,4 +37,20 @@ Op begeven moment werd het tijd om in javascript een functie aan te maken waarme
 
 ![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/f45b4efc-8c7a-4791-bae5-2334ca743e82)
 
-Hierna heb ik wat eventlisteners op mijn knoppen gezet, wanneer ik nu op een van de knoppen bovenaan de pagina klik wordt de functie toggleDisplayData aangeroepen. Hiermee kan ik bepaalde data in mijn Json file tonen wanneer er op een knop wordt geklikt. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki. Deze functie heb ik met behulp van mijn klasgenoten gebouwd. Ik wist gelukkig bij het maken van deze functie wel al hoe eventlisteners werken.
+Hierna heb ik wat eventlisteners op mijn knoppen gezet, wanneer ik nu op een van de knoppen bovenaan de pagina klik wordt de functie toggleDisplayData aangeroepen. Hiermee kan ik bepaalde data in mijn Json file tonen wanneer er op een knop wordt geklikt. Deze functie heb ik met behulp van mijn klasgenoten gebouwd. Ik wist gelukkig bij het maken van deze functie wel al hoe eventlisteners werkten. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki. 
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/26bb3638-578a-433f-8905-e6667a26e130)
+
+De functie toggledisplaydata was in die fase nog gewoon displaydata en werkte nog niet naar behoren. Dit heb ik uiteindelijk in week 2 opgelost met een beetje hulp van chatgpt. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki. 
+
+![image](https://github.com/JustinPrins98/web-app-from-scratch-2324/assets/118190801/fad9b449-e98a-4f25-b635-b54f1dba7537)
+Onderaan mijn pagina had ik een paar bewegende elementen geplaatst die moesten gaan bewegen wanneer je scrolt bij een bepaald punt op de web page. Ik had zelf geen idee hoe ik dit voor elkaar moest krijgen, daarom heb ik bij deze functie ook chatgpt om hulp gevraagd. Voor extra toelichting van deze functie kunt u mijn codedocumentatie bekijken in mijn wiki.
+
+## Wat heb ik deze week geleerd?
+- Flexbox
+- Costum properties
+- HTML & CSS basis
+- Wat een JSON file is
+- Hoe je data ophaalt. 
+
+
